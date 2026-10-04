@@ -25,6 +25,8 @@ I enjoy working across the stack—from designing React interfaces and REST APIs
   </a>
 </p>
 
+![](https://komarev.com/ghpvc/?username=SubratSinghRathore&label=PROFILE+VIEWS&style=for-the-badge&color=0EA5E9)
+
 ## 🛠️ Technical Skills
 
 ### Frontend
