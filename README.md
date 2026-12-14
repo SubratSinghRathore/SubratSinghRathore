@@ -1,5 +1,5 @@
 # 👋 Hi, I'm **Subrat Singh**
-
+# <a href="https://subratsinghrathore.github.io/portfolio-nextjs/">Portfolio</a>
 ### Full-Stack Developer · React · Node.js · System Design
 
 I’m a **Full-Stack Developer** focused on building scalable web applications, reliable backend systems, and clean, maintainable user interfaces.
